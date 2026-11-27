@@ -478,7 +478,7 @@ function settings(){
     action('JSONから復元','restore')+'<input id="restore-file" type="file" accept=".json,application/json" class="hidden"></div>'+
     '<p class="muted actions">記録はこのブラウザーに保存されます。復元すると、このアプリの記録と設定がバックアップの内容に置き換わります。</p>');
   return '<h1>設定</h1>'+(readError?panel('保存データを読み込めませんでした','<p class="inline-error">JSONバックアップから復元できます。</p>'):'')+
-    stores+goals+calendarSettings+backup+panel('使い方・注意事項',usage())+
+    stores+goals+calendarSettings+backup+panel('使い方・注意事項',usage()+'<p class="muted">© 2026 B面（Bside）｜<a href="https://blackpepper-bside.github.io/terms.html">利用規約</a></p>')+
     '<footer class="muted">B面　施術ログ Fit Free Ver.1.0</footer>';
 }
 function render(){
